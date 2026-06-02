@@ -1,0 +1,20 @@
+COMANDOS PARA BOT PERSONA 2 - MYRXA-REJX5
+
+1. Crear identidad de Persona 1:
+/rej_crear
+
+2. Ver estado:
+/rej_estado
+
+3. Enviar mensaje cifrado con doble capa IDEA + AES:
+/rej_enviar_p2 mensaje:Hola, este mensaje se cifra con IDEA y AES
+
+4. Ver paquete generado:
+/rej_ver_paquete paquete_id:ID_DEL_PAQUETE
+
+5. Reiniciar Persona 2 simulada:
+/rej_reset_p2
+
+6. Ver proceso de descifrado paso a paso:
+/rej_proceso_descifrado paquete_id:ID_DEL_PAQUETE
+
